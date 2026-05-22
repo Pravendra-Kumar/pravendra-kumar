@@ -1,4 +1,4 @@
-* 👋 Hi, I’m @Pravendra-Kumar  
+* 👋 Hi, I’m @Pravendra-K 
 * 💻 I’m a working .NET Developer, experienced with IIS Server deployment  
 * 🌱 Currently learning  Docker , AWS
 * 🤝 Looking to collaborate on interesting projects  
