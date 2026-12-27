@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Pravendra Kumar (@Pravendra-K)
+# 👋 Hi, I'm Pravendra Kumar
 
 ### 💻 .NET Developer | Backend Developer | AI & Automation Enthusiast 🤖
 
